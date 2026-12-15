@@ -76,9 +76,18 @@ def compare_report(actual, claimed):
             target = claimed['versions'][v]['pooled'] if scope == 'pooled' else claimed['versions'][v]['per_sequence'].get(scope, {})
             for k, x in c.items():
                 y = target.get(k)
+                source = 'published'
+                if y is None and k in ('fn', 'fp'):
+                    total = target.get('n_gt' if k == 'fn' else 'n_pred')
+                    tp = target.get('tp')
+                    if type(total) is int and type(tp) is int and 0 <= tp <= total:
+                        y = total - tp
+                        source = 'derived'
+                if y is None:
+                    source = 'not_available'
                 tol = 0.0005 if k in ('recall', 'precision') else 0
                 ok = isinstance(y, (int, float)) and x is not None and abs(x-y) <= tol
-                rows.append({'version': v, 'scope': scope, 'metric': k, 'measured': x, 'published': y, 'match': ok})
+                rows.append({'version': v, 'scope': scope, 'metric': k, 'measured': x, 'published': y, 'match': ok, 'reference_source': source})
     return rows
 
 
@@ -98,6 +107,10 @@ def write_reports(out, mode, actual, slices, weighted, discrepancies, group, rea
         md += f"\nRecall v2−v1: {(b['recall']-a['recall'])*100:+.2f} điểm %. IDSW: {b['idsw']-a['idsw']:+d}.\n"
     bad = [r for r in discrepancies if not r['match']]
     md += f'\nĐối chiếu thẻ công bố: {len(discrepancies)-len(bad)}/{len(discrepancies)} trường khớp (tolerance tỷ lệ 0,05 điểm %).\n'
+    direct = [r for r in discrepancies if r['reference_source'] == 'published']
+    derived = [r for r in discrepancies if r['reference_source'] == 'derived']
+    md += f"- Công bố trực tiếp: {sum(r['match'] for r in direct)}/{len(direct)} khớp.\n"
+    md += f"- Suy ra từ số đếm công bố (FN/FP): {sum(r['match'] for r in derived)}/{len(derived)} khớp.\n"
     for r in bad:
         md += f"- {r['version']} {r['scope']} {r['metric']}: tính {r['measured']}, công bố {r['published']}; cần kiểm giao thức/dữ liệu.\n"
     (out/'metrics_repro.md').write_text(md, encoding='utf-8')
