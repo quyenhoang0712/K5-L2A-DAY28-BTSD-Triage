@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "04-size-L1416-58",
+    "root_cause": "MDL",
+    "evidence": "size f58–59, 2 lượt. Trung vị support 90.5 điểm ở 62.875 m, ngoài sự kiện N/A, đối chứng 60.5 (2 hàng). Cùng triệu chứng V1 0/2. IoU L/V1, L/V2, V1/V2 0.852, 0.567, 0.62. Trung vị Δ l,w,h V2−L (m) [-3.096, 0.07, -0.034]. Trung vị điểm riêng L/V2 và chung 0.0/0.0/0.0. IoU ứng viên khác 0.0. Sát gap 0/2, cụm lỗi loại mục tiêu 0/2, tăng IoU >0,20 khi dịch frame 0/2. Cùng tăng trên nhóm vật khác 0/2. V1 khớp kích thước nhãn trong phần lớn lượt trong khi V2 lệch. 0/2 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau."
+  },
+  {
+    "ep": "01-yaw-L1244-23",
+    "root_cause": "LBL",
+    "evidence": "yaw f23–27, 5 lượt. Trung vị support 148.0 điểm ở 28.77 m, ngoài sự kiện 26.5, đối chứng 74.0 (135 hàng). Cùng triệu chứng V1 5/5. IoU L/V1, L/V2, V1/V2 0.812, 0.812, 1.0. Góc L/V2 179.622°, lệch trục 0.378°, sai góc vận tốc L/V1/V2 [178.863, 3.295, 3.295]°. Trung vị điểm riêng L/V2 và chung 0.0/0.0/8.0. IoU ứng viên khác 0.0. Sát gap 0/5, cụm lỗi loại mục tiêu 0/5, tăng IoU >0,20 khi dịch frame 0/5. Cùng tăng trên nhóm vật khác 0/5. Hướng V2 theo chuyển động, nhãn ngược chuyển động. V1 và V2 đồng thuận 5/5 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. MDL — Có thể do ghép hoặc lọc dự đoán. Kiểm quy ước hướng đầu xe, xe lùi và đối xứng π bằng quan sát độc lập. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán."
+  },
+  {
+    "ep": "05-id-L1186-16",
+    "root_cause": "MDL",
+    "evidence": "id f16–16, 1 lượt. Trung vị support 100.0 điểm ở 33.94 m, ngoài sự kiện 94.5, đối chứng 72.0 (131 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.753, 0.753, 1.0. Đổi V2 trong khi V1 giữ ID 1/1, ID đối ứng cùng tồn tại 1/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 5.0/0.0/1.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 giữ danh tính qua đúng chuyển tiếp mà V2 đổi ID. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "03-id-P20066-18",
+    "root_cause": "MDL",
+    "evidence": "id f18–18, 1 lượt. Trung vị support 588.0 điểm ở 9.55 m, ngoài sự kiện 164.0, đối chứng 329.0 (37 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.863, 0.863, 1.0. Đổi V2 trong khi V1 giữ ID 0/1, ID đối ứng cùng tồn tại 1/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 1.0/0.0/44.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. Hai danh tính nhãn cùng tồn tại, có thể V2 ghép nhầm vật. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "04-id-L1358-39",
+    "root_cause": "MDL",
+    "evidence": "id f39–39, 1 lượt. Trung vị support 93.0 điểm ở 36.66 m, ngoài sự kiện 105.5, đối chứng 74.0 (153 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.868, 0.868, 1.0. Đổi V2 trong khi V1 giữ ID 1/1, ID đối ứng cùng tồn tại 1/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 0.0/0.0/10.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 giữ danh tính qua đúng chuyển tiếp mà V2 đổi ID. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "01-id-L1379-50",
+    "root_cause": "SNS",
+    "evidence": "id f50–50, 1 lượt. Trung vị support 6.0 điểm ở 37.49 m, ngoài sự kiện 6.5, đối chứng 45.5 (180 hàng). Cùng triệu chứng V1 1/1. IoU L/V1, L/V2, V1/V2 0.899, 0.899, 1.0. Đổi V2 trong khi V1 giữ ID 0/1, ID đối ứng cùng tồn tại 0/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 0.0/0.0/1.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. Chưa tách được các giả thuyết.  1/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. V1 và V2 đồng thuận 1/1 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. MDL/LBL — Các hướng hiện chưa phân biệt được. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật.\nMật độ điểm LiDAR trong hộp thấp, làm hạn chế khả năng quan sát và duy trì định danh vật thể. Nghiêng về SNS, nhưng chưa loại trừ lỗi tracker (MDL). Mức tin cậy thấp."
+  },
+  {
+    "ep": "04-id-L1361-39",
+    "root_cause": "MDL",
+    "evidence": "id f39–39, 1 lượt. Trung vị support 270.0 điểm ở 37.63 m, ngoài sự kiện 275.0, đối chứng 213.0 (4 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.915, 0.915, 1.0. Đổi V2 trong khi V1 giữ ID 1/1, ID đối ứng cùng tồn tại 1/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 0.0/0.0/20.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 giữ danh tính qua đúng chuyển tiếp mà V2 đổi ID. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "02-id-L1313-46",
+    "root_cause": "MDL",
+    "evidence": "id f46–46, 1 lượt. Trung vị support 21.0 điểm ở 40.55 m, ngoài sự kiện 17.0, đối chứng 20.0 (13 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.582, 0.582, 1.0. Đổi V2 trong khi V1 giữ ID 1/1, ID đối ứng cùng tồn tại 0/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 0.0/0.0/1.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 giữ danh tính qua đúng chuyển tiếp mà V2 đổi ID. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "03-id-L1140-15",
+    "root_cause": "MDL",
+    "evidence": "id f15–15, 1 lượt. Trung vị support 33.0 điểm ở 28.81 m, ngoài sự kiện 292.0, đối chứng 30.0 (180 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.794, 0.794, 1.0. Đổi V2 trong khi V1 giữ ID 1/1, ID đối ứng cùng tồn tại 0/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 2.0/0.0/2.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 giữ danh tính qua đúng chuyển tiếp mà V2 đổi ID. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "01-id-P20231-43",
+    "root_cause": "MDL",
+    "evidence": "id f43–43, 1 lượt. Trung vị support 9.0 điểm ở 37.04 m, ngoài sự kiện 72.0, đối chứng 40.0 (189 hàng). Cùng triệu chứng V1 1/1. IoU L/V1, L/V2, V1/V2 0.745, 0.745, 1.0. Đổi V2 trong khi V1 giữ ID 0/1, ID đối ứng cùng tồn tại 1/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 20.0/0.0/1.0. IoU ứng viên khác 0.702. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. Hai danh tính nhãn cùng tồn tại, có thể V2 ghép nhầm vật. 1/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "04-id-L1186-24",
+    "root_cause": "MDL",
+    "evidence": "id f24–24, 1 lượt. Trung vị support 1768.0 điểm ở 10.44 m, ngoài sự kiện 574.0, đối chứng 1285.0 (158 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.921, 0.921, 1.0. Đổi V2 trong khi V1 giữ ID 1/1, ID đối ứng cùng tồn tại 0/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 45.0/0.0/232.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 1/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 giữ danh tính qua đúng chuyển tiếp mà V2 đổi ID. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "01-cls-L1116-0",
+    "root_cause": "LBL",
+    "evidence": "cls f0–8, 9 lượt. Trung vị support 157.0 điểm ở 25.2 m, ngoài sự kiện 30.0, đối chứng 429.5 (6 hàng). Cùng triệu chứng V1 9/9. IoU L/V1, L/V2, V1/V2 0.886, 0.886, 1.0. Khoảng cách log kích thước nghiêng về class L/V2 lần lượt 0/8 trên 9 lượt. Hai dự đoán đồng thuận 9/9. Trung vị điểm riêng L/V2 và chung 0.0/0.0/13.0. IoU ứng viên khác 0.0. Sát gap 0/9, cụm lỗi loại mục tiêu 0/9, tăng IoU >0,20 khi dịch frame 0/9. Cùng tăng trên nhóm vật khác 0/9. Hai dự đoán cùng class và cùng lệch nhãn. Kích thước gần nhóm tham chiếu class dự đoán hơn. V1 và V2 đồng thuận 9/9 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. MDL — Có thể do ghép hoặc lọc dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán."
+  },
+  {
+    "ep": "05-id-L1231-18",
+    "root_cause": "MDL",
+    "evidence": "id f18–18, 1 lượt. Trung vị support 190.0 điểm ở 32.88 m, ngoài sự kiện 160.5, đối chứng 83.0 (141 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.904, 0.904, 1.0. Đổi V2 trong khi V1 giữ ID 1/1, ID đối ứng cùng tồn tại 0/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 0.0/0.0/12.0. IoU ứng viên khác 0.0. Sát gap 1/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 giữ danh tính qua đúng chuyển tiếp mà V2 đổi ID. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "03-id-L1262-51",
+    "root_cause": "MDL",
+    "evidence": "id f51–51, 1 lượt. Trung vị support 987.0 điểm ở 9.5 m, ngoài sự kiện 18.5, đối chứng 1248.0 (111 hàng). Cùng triệu chứng V1 1/1. IoU L/V1, L/V2, V1/V2 0.887, 0.887, 1.0. Đổi V2 trong khi V1 giữ ID 0/1, ID đối ứng cùng tồn tại 0/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 0.0/1.0/62.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. Hộp khớp và có điểm dù kết nối danh tính gián đoạn. 1/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "05-cls-L1490-39",
+    "root_cause": "LBL",
+    "evidence": "cls f39–39, 1 lượt. Trung vị support 439.0 điểm ở 25.51 m, ngoài sự kiện 505.0, đối chứng 576.0 (13 hàng). Cùng triệu chứng V1 1/1. IoU L/V1, L/V2, V1/V2 0.9, 0.9, 1.0. Khoảng cách log kích thước nghiêng về class L/V2 lần lượt 0/1 trên 1 lượt. Hai dự đoán đồng thuận 1/1. Trung vị điểm riêng L/V2 và chung 2.0/0.0/36.0. IoU ứng viên khác 0.748. Sát gap 0/1, cụm lỗi loại mục tiêu 1/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. Hai dự đoán cùng class và cùng lệch nhãn. Kích thước gần nhóm tham chiếu class dự đoán hơn. V1 và V2 đồng thuận 1/1 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. MDL — Có thể do ghép hoặc lọc dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán."
+  },
+  {
+    "ep": "03-size-L1297-31",
+    "root_cause": "MDL",
+    "evidence": "size f31–34, 4 lượt. Trung vị support 386.0 điểm ở 43.055 m, ngoài sự kiện 46.5, đối chứng 264.0 (5 hàng). Cùng triệu chứng V1 0/4. IoU L/V1, L/V2, V1/V2 0.87, 0.555, 0.62. Trung vị Δ l,w,h V2−L (m) [-4.928, 0.088, -0.066]. Trung vị điểm riêng L/V2 và chung 20.0/0.0/4.0. IoU ứng viên khác 0.0. Sát gap 0/4, cụm lỗi loại mục tiêu 0/4, tăng IoU >0,20 khi dịch frame 0/4. Cùng tăng trên nhóm vật khác 0/4. V1 khớp kích thước nhãn trong phần lớn lượt trong khi V2 lệch. V2 bỏ ra ngoài nhiều điểm riêng nhãn trong khi V1 khớp. 0/4 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau."
+  },
+  {
+    "ep": "05-size-L1415-29",
+    "root_cause": "MDL",
+    "evidence": "size f29–29, 1 lượt. Trung vị support 86.0 điểm ở 44.91 m, ngoài sự kiện N/A, đối chứng 59.0 (7 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.842, 0.558, 0.62. Trung vị Δ l,w,h V2−L (m) [-3.643, -0.141, -0.204]. Trung vị điểm riêng L/V2 và chung 3.0/0.0/0.0. IoU ứng viên khác 0.0. Sát gap 1/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 khớp kích thước nhãn trong phần lớn lượt trong khi V2 lệch. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau."
+  },
+  {
+    "ep": "01-id-P20210-38",
+    "root_cause": "MDL",
+    "evidence": "id f38–38, 1 lượt. Trung vị support 49.0 điểm ở 29.46 m, ngoài sự kiện 45.5, đối chứng 29.0 (118 hàng). Cùng triệu chứng V1 1/1. IoU L/V1, L/V2, V1/V2 0.762, 0.762, 1.0. Đổi V2 trong khi V1 giữ ID 0/1, ID đối ứng cùng tồn tại 1/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 0.0/0.0/6.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. Hai danh tính nhãn cùng tồn tại, có thể V2 ghép nhầm vật. 1/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "02-id-L1126-3",
+    "root_cause": "MDL",
+    "evidence": "id f3–3, 1 lượt. Trung vị support 37.0 điểm ở 29.11 m, ngoài sự kiện 39.0, đối chứng 121.0 (135 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.87, 0.87, 1.0. Đổi V2 trong khi V1 giữ ID 1/1, ID đối ứng cùng tồn tại 1/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 0.0/0.0/3.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 giữ danh tính qua đúng chuyển tiếp mà V2 đổi ID. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "05-size-L1325-22",
+    "root_cause": "MDL",
+    "evidence": "size f22–25, 4 lượt. Trung vị support 181.0 điểm ở 57.09 m, ngoài sự kiện N/A, đối chứng 73.0 (4 hàng). Cùng triệu chứng V1 0/4. IoU L/V1, L/V2, V1/V2 0.919, 0.614, 0.62. Trung vị Δ l,w,h V2−L (m) [-3.792, -0.01, 0.018]. Trung vị điểm riêng L/V2 và chung 11.0/0.0/0.0. IoU ứng viên khác 0.0. Sát gap 2/4, cụm lỗi loại mục tiêu 0/4, tăng IoU >0,20 khi dịch frame 0/4. Cùng tăng trên nhóm vật khác 0/4. V1 khớp kích thước nhãn trong phần lớn lượt trong khi V2 lệch. V2 bỏ ra ngoài nhiều điểm riêng nhãn trong khi V1 khớp. 0/4 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau."
+  },
+  {
+    "ep": "01-cls-L1196-10",
+    "root_cause": "LBL",
+    "evidence": "cls f10–14, 5 lượt. Trung vị support 58.0 điểm ở 36.23 m, ngoài sự kiện N/A, đối chứng 156.0 (23 hàng). Cùng triệu chứng V1 5/5. IoU L/V1, L/V2, V1/V2 0.833, 0.833, 1.0. Khoảng cách log kích thước nghiêng về class L/V2 lần lượt 0/5 trên 5 lượt. Hai dự đoán đồng thuận 5/5. Trung vị điểm riêng L/V2 và chung 0.0/0.0/3.0. IoU ứng viên khác 0.0. Sát gap 0/5, cụm lỗi loại mục tiêu 0/5, tăng IoU >0,20 khi dịch frame 0/5. Cùng tăng trên nhóm vật khác 0/5. Hai dự đoán cùng class và cùng lệch nhãn. Kích thước gần nhóm tham chiếu class dự đoán hơn. V1 và V2 đồng thuận 5/5 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. MDL — Có thể do ghép hoặc lọc dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán."
+  },
+  {
+    "ep": "03-id-L1261-49",
+    "root_cause": "SNS",
+    "evidence": "id f49–49, 1 lượt. Trung vị support 0.0 điểm ở 14.82 m, ngoài sự kiện 627.5, đối chứng 316.0 (109 hàng). Cùng triệu chứng V1 1/1. IoU L/V1, L/V2, V1/V2 0.945, 0.945, 1.0. Đổi V2 trong khi V1 giữ ID 0/1, ID đối ứng cùng tồn tại 0/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 0.0/0.0/0.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 1/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. Số điểm thấp hơn một nửa mốc cùng track hoặc nhóm tương đương. 0.0 điểm trung vị. Điểm ít cũng có thể do vị trí hộp, chưa xác nhận mất tia. MDL — Có thể do ghép hoặc lọc dự đoán. Kiểm tia LiDAR, vật chắn và đám mây XYZ cùng góc quét. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán."
+  },
+  {
+    "ep": "01-id-L1404-56",
+    "root_cause": "MDL",
+    "evidence": "id f56–58, 2 lượt. Trung vị support 157.5 điểm ở 34.19 m, ngoài sự kiện 157.0, đối chứng 153.0 (13 hàng). Cùng triệu chứng V1 2/2. IoU L/V1, L/V2, V1/V2 0.883, 0.883, 1.0. Đổi V2 trong khi V1 giữ ID 0/2, ID đối ứng cùng tồn tại 2/2, chuyển liền mạch 0/2, qua gap 0/2. Trung vị điểm riêng L/V2 và chung 1.5/0.0/12.0. IoU ứng viên khác 0.756. Sát gap 0/2, cụm lỗi loại mục tiêu 0/2, tăng IoU >0,20 khi dịch frame 0/2. Cùng tăng trên nhóm vật khác 0/2. Hộp khớp và có điểm dù kết nối danh tính gián đoạn. 2/2 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "05-id-L1230-16",
+    "root_cause": "MDL",
+    "evidence": "id f16–16, 1 lượt. Trung vị support 235.0 điểm ở 17.86 m, ngoài sự kiện 58.0, đối chứng 473.0 (174 hàng). Cùng triệu chứng V1 0/1. IoU L/V1, L/V2, V1/V2 0.846, 0.846, 1.0. Đổi V2 trong khi V1 giữ ID 1/1, ID đối ứng cùng tồn tại 0/1, chuyển liền mạch 0/1, qua gap 0/1. Trung vị điểm riêng L/V2 và chung 2.0/0.0/9.0. IoU ứng viên khác 0.0. Sát gap 0/1, cụm lỗi loại mục tiêu 0/1, tăng IoU >0,20 khi dịch frame 0/1. Cùng tăng trên nhóm vật khác 0/1. V1 giữ danh tính qua đúng chuyển tiếp mà V2 đổi ID. 0/1 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Xem hai quỹ đạo nhãn ở giao cắt và phân biệt tách ID với hai vật thật."
+  },
+  {
+    "ep": "01-fp-P20206-33",
+    "root_cause": "LBL",
+    "evidence": "fp f33–38, 6 lượt. Trung vị support 60.0 điểm ở 37.015 m, ngoài sự kiện N/A, đối chứng 156.0 (24 hàng). Cùng triệu chứng V1 6/6. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1/V2 đồng thuận hình học và lớp 6/6, V2 chồng nhãn ≥0,3 nhưng mất ghép 0/6, điểm chung hai dự đoán 7.5. Trung vị điểm riêng L/V2 và chung 2.0/7.5/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) N/A/N/A. Sát gap 0/6, cụm lỗi loại mục tiêu 0/6, tăng IoU >0,20 khi dịch frame 0/6. Cùng tăng trên nhóm vật khác 0/6. Hai phiên bản cùng phát hiện vùng có điểm ngoài ghép, có thể thiếu nhãn. V1 và V2 đồng thuận 6/6 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. MDL — Có thể do ghép hoặc lọc dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán."
+  },
+  {
+    "ep": "03-miss-L1248-21",
+    "root_cause": "MDL",
+    "evidence": "miss f21–23, 3 lượt. Trung vị support 0.0 điểm ở 38.51 m, ngoài sự kiện N/A, đối chứng 21.0 (31 hàng). Cùng triệu chứng V1 2/3. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1 ghép sạch 1/3. Điểm phía trước trung vị 10.0. Trung vị điểm riêng L/V2 và chung 0.0/2.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) N/A/N/A. Sát gap 2/3, cụm lỗi loại mục tiêu 2/3, tăng IoU >0,20 khi dịch frame 0/3. Cùng tăng trên nhóm vật khác 0/3. Chưa tách được các giả thuyết. Số điểm thấp hơn một nửa mốc cùng track hoặc nhóm tương đương. Cụm lỗi vẫn tồn tại sát khoảng đứt sau khi bỏ mục tiêu. 0.0 điểm trung vị. Điểm ít cũng có thể do vị trí hộp, chưa xác nhận mất tia. 1/3 ngoài gap, 1/3 không có cụm lỗi theo phép kiểm. Dịch frame có thể chỉ phản ánh vật chuyển động. SNS/PRC — Các hướng hiện chưa phân biệt được. Kiểm tia LiDAR, vật chắn và đám mây XYZ cùng góc quét. So log reset tracker, đồng bộ timestamp và các vật khác cùng frame.\nV1 phù hợp với vị trí nhãn, trong khi V2 dự đoán lệch tâm và không ghép được với nhãn. Nghiêng về lỗi định vị của mô hình V2 (MDL)."
+  },
+  {
+    "ep": "04-miss-L1131-1",
+    "root_cause": "MDL",
+    "evidence": "miss f1–3, 3 lượt. Trung vị support 60.0 điểm ở 23.53 m, ngoài sự kiện N/A, đối chứng 53.5 (18 hàng). Cùng triệu chứng V1 0/3. IoU L/V1, L/V2, V1/V2 0.659, 0.0, 0.0. V1 ghép sạch 3/3. Điểm phía trước trung vị 3.0. Trung vị điểm riêng L/V2 và chung 4.0/31.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) N/A/N/A. Sát gap 2/3, cụm lỗi loại mục tiêu 0/3, tăng IoU >0,20 khi dịch frame 0/3. Cùng tăng trên nhóm vật khác 0/3. V1 ghép sạch trên phần lớn lượt V2 mất ghép. 0/3 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau."
+  },
+  {
+    "ep": "05-miss-L1545-45",
+    "root_cause": "SNS",
+    "evidence": "miss f45–48, 4 lượt. Trung vị support 0.0 điểm ở 53.22 m, ngoài sự kiện 7.0, đối chứng 21.0 (111 hàng). Cùng triệu chứng V1 4/4. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1 ghép sạch 0/4. Điểm phía trước trung vị 0.0. Trung vị điểm riêng L/V2 và chung 0.0/19.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) (44, 20424)/N/A. Sát gap 0/4, cụm lỗi loại mục tiêu 3/4, tăng IoU >0,20 khi dịch frame 1/4. Cùng tăng trên nhóm vật khác 0/4. Số điểm thấp hơn một nửa mốc cùng track hoặc nhóm tương đương. Mục tiêu xa ít điểm và triệu chứng lặp giữa hai phiên bản. 0.0 điểm trung vị. Điểm ít cũng có thể do vị trí hộp, chưa xác nhận mất tia. MDL — Có thể do ghép hoặc lọc dự đoán. Kiểm tia LiDAR, vật chắn và đám mây XYZ cùng góc quét. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán."
+  },
+  {
+    "ep": "05-miss-L1147-6",
+    "root_cause": "MDL",
+    "evidence": "miss f6–8, 3 lượt. Trung vị support 1231.0 điểm ở 11.7 m, ngoài sự kiện 161.5, đối chứng 854.0 (141 hàng). Cùng triệu chứng V1 1/3. IoU L/V1, L/V2, V1/V2 0.851, 0.0, 0.0. V1 ghép sạch 2/3. Điểm phía trước trung vị 0.0. Trung vị điểm riêng L/V2 và chung 138.0/169.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) (5, 20031)/(9, 20098). Sát gap 0/3, cụm lỗi loại mục tiêu 0/3, tăng IoU >0,20 khi dịch frame 1/3. Cùng tăng trên nhóm vật khác 0/3. V1 ghép sạch trên phần lớn lượt V2 mất ghép. Mục tiêu gần còn điểm riêng trong footprint nhãn khi V2 không ghép. 1/3 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau."
+  },
+  {
+    "ep": "03-fp-P20267-30",
+    "root_cause": "SNS",
+    "evidence": "fp f30–32, 3 lượt. Trung vị support 0.0 điểm ở 27.79 m, ngoài sự kiện N/A, đối chứng 31.0 (168 hàng). Cùng triệu chứng V1 0/3. IoU L/V1, L/V2, V1/V2 0.783, 0.0, 0.0. V1/V2 đồng thuận hình học và lớp 0/3, V2 chồng nhãn ≥0,3 nhưng mất ghép 0/3, điểm chung hai dự đoán 0.0. Trung vị điểm riêng L/V2 và chung 30.0/0.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) N/A/N/A. Sát gap 0/3, cụm lỗi loại mục tiêu 1/3, tăng IoU >0,20 khi dịch frame 0/3. Cùng tăng trên nhóm vật khác 0/3. Chưa tách được các giả thuyết. FP V2 ít điểm không có FP V1 tương ứng. Số điểm thấp hơn một nửa mốc cùng track hoặc nhóm tương đương. 0/3 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. 0.0 điểm trung vị. Điểm ít cũng có thể do vị trí hộp, chưa xác nhận mất tia. MDL/SNS — Các hướng hiện chưa phân biệt được. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Kiểm tia LiDAR, vật chắn và đám mây XYZ cùng góc quét.\nĐiểm LiDAR hỗ trợ vật thể rất thưa, gây khó khăn cho việc định vị và duy trì track. Nghiêng về SNS, chưa loại trừ MDL."
+  },
+  {
+    "ep": "04-miss-L1233-15",
+    "root_cause": "SNS",
+    "evidence": "miss f15–22, 7 lượt. Trung vị support 0.0 điểm ở 61.85 m, ngoài sự kiện 0.0, đối chứng 15.0 (105 hàng). Cùng triệu chứng V1 7/7. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1 ghép sạch 0/7. Điểm phía trước trung vị 0.0. Trung vị điểm riêng L/V2 và chung 0.0/0.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) N/A/N/A. Sát gap 0/7, cụm lỗi loại mục tiêu 2/7, tăng IoU >0,20 khi dịch frame 0/7. Cùng tăng trên nhóm vật khác 0/7. Số điểm thấp hơn một nửa mốc cùng track hoặc nhóm tương đương. Mục tiêu xa ít điểm và triệu chứng lặp giữa hai phiên bản. 0.0 điểm trung vị. Điểm ít cũng có thể do vị trí hộp, chưa xác nhận mất tia. LBL — Hộp trống kéo dài trong khi vật cùng lớp có điểm và cả hai phiên bản đều bỏ qua. Kiểm tia LiDAR, vật chắn và đám mây XYZ cùng góc quét. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau."
+  },
+  {
+    "ep": "04-miss-L1248-20",
+    "root_cause": "SNS",
+    "evidence": "miss f20–24, 4 lượt. Trung vị support 0.0 điểm ở 31.025 m, ngoài sự kiện 62.5, đối chứng 123.0 (200 hàng). Cùng triệu chứng V1 4/4. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1 ghép sạch 0/4. Điểm phía trước trung vị 0.0. Trung vị điểm riêng L/V2 và chung 0.0/0.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) (19, 20126)/N/A. Sát gap 0/4, cụm lỗi loại mục tiêu 3/4, tăng IoU >0,20 khi dịch frame 0/4. Cùng tăng trên nhóm vật khác 0/4. Số điểm thấp hơn một nửa mốc cùng track hoặc nhóm tương đương. 0.0 điểm trung vị. Điểm ít cũng có thể do vị trí hộp, chưa xác nhận mất tia. MDL — Có thể do ghép hoặc lọc dự đoán. Kiểm tia LiDAR, vật chắn và đám mây XYZ cùng góc quét. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán."
+  },
+  {
+    "ep": "03-fp-P20141-22",
+    "root_cause": "LBL",
+    "evidence": "fp f22–25, 3 lượt. Trung vị support 159.0 điểm ở 33.06 m, ngoài sự kiện 395.0, đối chứng 27.0 (225 hàng). Cùng triệu chứng V1 3/3. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1/V2 đồng thuận hình học và lớp 3/3, V2 chồng nhãn ≥0,3 nhưng mất ghép 0/3, điểm chung hai dự đoán 16.0. Trung vị điểm riêng L/V2 và chung 0.0/16.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) (21, 1243)/N/A. Sát gap 1/3, cụm lỗi loại mục tiêu 3/3, tăng IoU >0,20 khi dịch frame 1/3. Cùng tăng trên nhóm vật khác 0/3. Chưa tách được các giả thuyết. Hai phiên bản cùng phát hiện vùng có điểm ngoài ghép, có thể thiếu nhãn. Cụm lỗi vẫn tồn tại sát khoảng đứt sau khi bỏ mục tiêu. V1 và V2 đồng thuận 3/3 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. 2/3 ngoài gap, 0/3 không có cụm lỗi theo phép kiểm. Dịch frame có thể chỉ phản ánh vật chuyển động. LBL/PRC — Các hướng hiện chưa phân biệt được. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau. So log reset tracker, đồng bộ timestamp và các vật khác cùng frame.\nV1 và V2 có hình học gần trùng nhau, trong khi nhãn sai khác đáng kể về vị trí và hướng. Nghi vấn lỗi nhãn (LBL), cần kiểm tra tính liên tục của vật thể qua các frame lân cận để loại trừ nhầm đối tượng."
+  },
+  {
+    "ep": "04-miss-L1246-20",
+    "root_cause": "MDL",
+    "evidence": "miss f20–24, 4 lượt. Trung vị support 790.0 điểm ở 14.14 m, ngoài sự kiện 164.5, đối chứng 720.0 (175 hàng). Cùng triệu chứng V1 1/4. IoU L/V1, L/V2, V1/V2 0.9, 0.0, 0.0. V1 ghép sạch 3/4. Điểm phía trước trung vị 0.0. Trung vị điểm riêng L/V2 và chung 109.5/46.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) (19, 20127)/N/A. Sát gap 0/4, cụm lỗi loại mục tiêu 3/4, tăng IoU >0,20 khi dịch frame 0/4. Cùng tăng trên nhóm vật khác 0/4. V1 ghép sạch trên phần lớn lượt V2 mất ghép. Mục tiêu gần còn điểm riêng trong footprint nhãn khi V2 không ghép. 1/4 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. LBL — Có thể do sai hộp hoặc định danh nhãn. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau."
+  },
+  {
+    "ep": "03-fp-P20169-24",
+    "root_cause": "SNS",
+    "evidence": "fp f24–27, 4 lượt. Trung vị support 20.0 điểm ở 50.99 m, ngoài sự kiện 298.0, đối chứng 7.0 (12 hàng). Cùng triệu chứng V1 4/4. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1/V2 đồng thuận hình học và lớp 4/4, V2 chồng nhãn ≥0,3 nhưng mất ghép 0/4, điểm chung hai dự đoán 0.0. Trung vị điểm riêng L/V2 và chung 0.0/0.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) (21, 1258)/N/A. Sát gap 0/4, cụm lỗi loại mục tiêu 4/4, tăng IoU >0,20 khi dịch frame 0/4. Cùng tăng trên nhóm vật khác 0/4. Chưa tách được các giả thuyết.  4/4 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. V1 và V2 đồng thuận 4/4 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. MDL/LBL — Các hướng hiện chưa phân biệt được. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau.\nĐiểm LiDAR trong vùng vật thể thưa, hạn chế khả năng xác minh sự tồn tại và hình học của đối tượng. Nghiêng về SNS, chưa loại trừ lỗi nhãn (LBL)."
+  },
+  {
+    "ep": "05-miss-L1582-52",
+    "root_cause": "SNS",
+    "evidence": "miss f52–56, 5 lượt. Trung vị support 0.0 điểm ở 25.97 m, ngoài sự kiện N/A, đối chứng 180.0 (133 hàng). Cùng triệu chứng V1 5/5. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1 ghép sạch 0/5. Điểm phía trước trung vị 37.0. Trung vị điểm riêng L/V2 và chung 0.0/42.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) N/A/N/A. Sát gap 0/5, cụm lỗi loại mục tiêu 1/5, tăng IoU >0,20 khi dịch frame 0/5. Cùng tăng trên nhóm vật khác 0/5. Số điểm thấp hơn một nửa mốc cùng track hoặc nhóm tương đương. 0.0 điểm trung vị. Điểm ít cũng có thể do vị trí hộp, chưa xác nhận mất tia. MDL — Có thể do ghép hoặc lọc dự đoán. Kiểm tia LiDAR, vật chắn và đám mây XYZ cùng góc quét. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán."
+  },
+  {
+    "ep": "01-miss-L1412-49",
+    "root_cause": "LBL",
+    "evidence": "miss f49–51, 3 lượt. Trung vị support 6.0 điểm ở 27.38 m, ngoài sự kiện N/A, đối chứng 93.0 (131 hàng). Cùng triệu chứng V1 3/3. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1 ghép sạch 0/3. Điểm phía trước trung vị 45.0. Trung vị điểm riêng L/V2 và chung 0.0/3.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) N/A/N/A. Sát gap 0/3, cụm lỗi loại mục tiêu 0/3, tăng IoU >0,20 khi dịch frame 0/3. Cùng tăng trên nhóm vật khác 0/3. Chưa tách được các giả thuyết.  3/3 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. V1 và V2 đồng thuận 3/3 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. MDL/LBL — Các hướng hiện chưa phân biệt được. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau.\nHộp nhãn không có điểm LiDAR bên trong, trong khi V1 và V2 có điểm hỗ trợ và cùng dự đoán class 3. Nghi vấn nhãn sai vị trí hoặc sai lớp. Chưa loại trừ khả năng hai mô hình nhận diện một vật thể khác."
+  },
+  {
+    "ep": "05-miss-L1500-41",
+    "root_cause": "LBL",
+    "evidence": "miss f41–44, 3 lượt. Trung vị support 125.0 điểm ở 45.94 m, ngoài sự kiện 71.0, đối chứng 44.5 (132 hàng). Cùng triệu chứng V1 3/3. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1 ghép sạch 0/3. Điểm phía trước trung vị 13.0. Trung vị điểm riêng L/V2 và chung 12.0/5.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) (40, 20379)/N/A. Sát gap 0/3, cụm lỗi loại mục tiêu 0/3, tăng IoU >0,20 khi dịch frame 0/3. Cùng tăng trên nhóm vật khác 0/3. Chưa tách được các giả thuyết.  3/3 lặp ở V1 làm yếu giả thuyết hồi quy riêng V2. Ghép có thể đổi ở giao cắt. V1 và V2 đồng thuận 3/3 về lớp và vùng. Đồng thuận có thể do thiên lệch chung, BEV thiếu z. MDL/LBL — Các hướng hiện chưa phân biệt được. Kiểm score trước lọc, cạnh tranh ghép và quỹ đạo dự đoán. Đối chiếu cạnh hộp và class với XYZ gốc, kiểm nhãn trước/sau.\nHộp nhãn có điểm LiDAR hỗ trợ bên trong, nhưng không thấy dự đoán V1 và V2 tương ứng trong vùng hiển thị. Nghi vấn lỗi bỏ sót vật thể của mô hình, chưa loại trừ giới hạn quan sát của cảm biến."
+  },
+  {
+    "ep": "03-miss-L1245-22",
+    "root_cause": "SNS",
+    "evidence": "miss f22–24, 3 lượt. Trung vị support 0.0 điểm ở 46.17 m, ngoài sự kiện 726.0, đối chứng 24.0 (52 hàng). Cùng triệu chứng V1 3/3. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1 ghép sạch 0/3. Điểm phía trước trung vị 14.0. Trung vị điểm riêng L/V2 và chung 0.0/3.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) (21, 20132)/N/A. Sát gap 1/3, cụm lỗi loại mục tiêu 3/3, tăng IoU >0,20 khi dịch frame 0/3. Cùng tăng trên nhóm vật khác 0/3. Số điểm thấp hơn một nửa mốc cùng track hoặc nhóm tương đương. Mục tiêu xa ít điểm và triệu chứng lặp giữa hai phiên bản. Có điểm gần hơn trong nón nhìn vật xa thưa điểm. 0.0 điểm trung vị. Điểm ít cũng có thể do vị trí hộp, chưa xác nhận mất tia. PRC — Cụm lỗi vẫn tồn tại sát khoảng đứt sau khi bỏ mục tiêu. Kiểm tia LiDAR, vật chắn và đám mây XYZ cùng góc quét. So log reset tracker, đồng bộ timestamp và các vật khác cùng frame."
+  },
+  {
+    "ep": "03-miss-L1243-22",
+    "root_cause": "SNS",
+    "evidence": "miss f22–24, 3 lượt. Trung vị support 0.0 điểm ở 43.23 m, ngoài sự kiện 514.0, đối chứng 30.0 (77 hàng). Cùng triệu chứng V1 3/3. IoU L/V1, L/V2, V1/V2 0.0, 0.0, 1.0. V1 ghép sạch 0/3. Điểm phía trước trung vị 15.0. Trung vị điểm riêng L/V2 và chung 0.0/1.0/0.0. IoU ứng viên khác 0.0. Ghép trước/sau (frame, ID đối ứng) (21, 20141)/N/A. Sát gap 1/3, cụm lỗi loại mục tiêu 3/3, tăng IoU >0,20 khi dịch frame 0/3. Cùng tăng trên nhóm vật khác 0/3. Số điểm thấp hơn một nửa mốc cùng track hoặc nhóm tương đương. Mục tiêu xa ít điểm và triệu chứng lặp giữa hai phiên bản. Có điểm gần hơn trong nón nhìn vật xa thưa điểm. 0.0 điểm trung vị. Điểm ít cũng có thể do vị trí hộp, chưa xác nhận mất tia. PRC — Cụm lỗi vẫn tồn tại sát khoảng đứt sau khi bỏ mục tiêu. Kiểm tia LiDAR, vật chắn và đám mây XYZ cùng góc quét. So log reset tracker, đồng bộ timestamp và các vật khác cùng frame."
+  }
+]
