@@ -1,0 +1,8 @@
+op,seq,track,a1,a2,a3,a4
+set_yaw,sequence_01,1244,23,1.581392654,,
+set_yaw,sequence_01,1244,24,1.579292654,,
+set_yaw,sequence_01,1244,25,1.575792654,,
+set_yaw,sequence_01,1244,26,1.558492654,,
+set_yaw,sequence_01,1244,27,1.643992654,,
+set_class,sequence_01,1116,1,,,
+set_class,sequence_01,1196,1,,,
